@@ -1,0 +1,101 @@
+maquina,turno,producao_unidades,vibracao_mm_s,corrente_a,temperatura_c,status
+M01,Manhã,579,1.69,8.38,40.54,Não defeituosa
+M02,Manhã,779,2.73,14.14,63.34,Não defeituosa
+M03,Tarde,812,2.15,17.59,67.55,Não defeituosa
+M04,Tarde,760,1.07,12.12,59.41,Não defeituosa
+M05,Tarde,848,3.49,16.09,61.11,Não defeituosa
+M06,Tarde,856,2.88,17.51,68.6,Não defeituosa
+M07,Noite,634,0.79,6.77,33.71,Não defeituosa
+M08,Tarde,485,5.13,14.98,63.27,Defeituosa
+M09,Tarde,647,3.07,14.7,44.3,Não defeituosa
+M10,Tarde,376,2.61,10.16,57.36,Defeituosa
+M11,Tarde,757,1.49,10.14,53.76,Não defeituosa
+M12,Tarde,693,1.4,7.81,48.71,Não defeituosa
+M13,Manhã,487,6.49,16.29,74.74,Defeituosa
+M14,Manhã,517,1.91,9.42,42.47,Não defeituosa
+M15,Noite,645,2.38,9.37,46.05,Não defeituosa
+M16,Tarde,638,5.06,22.84,73.79,Defeituosa
+M17,Tarde,342,0.53,2.52,41.36,Não defeituosa
+M18,Manhã,683,2.2,10.97,45.15,Não defeituosa
+M19,Tarde,613,4.98,18.06,63.67,Defeituosa
+M20,Tarde,660,2.75,9.93,56.61,Não defeituosa
+M21,Tarde,600,2.3,12.44,61.14,Não defeituosa
+M22,Tarde,667,2.52,10.78,52.4,Não defeituosa
+M23,Tarde,342,4.69,10.79,59.8,Defeituosa
+M24,Noite,570,2.5,9.48,39.61,Não defeituosa
+M25,Tarde,762,3.6,18.73,58.12,Não defeituosa
+M26,Noite,785,1.17,17.78,58.73,Não defeituosa
+M27,Noite,787,0.66,13.1,58.61,Não defeituosa
+M28,Tarde,664,3.46,18.22,55.8,Não defeituosa
+M29,Noite,846,3.78,14.94,61.22,Não defeituosa
+M30,Manhã,638,0.64,12.38,43.73,Não defeituosa
+M31,Noite,645,0.48,11.09,54.07,Não defeituosa
+M32,Noite,530,5.46,17.14,68.32,Defeituosa
+M33,Tarde,613,2.8,11.85,45.67,Não defeituosa
+M34,Noite,875,4.45,22.59,60.26,Não defeituosa
+M35,Tarde,570,2.71,14.22,35.96,Não defeituosa
+M36,Manhã,814,2.47,13.36,58.82,Não defeituosa
+M37,Noite,812,2.17,17.8,40.5,Não defeituosa
+M38,Manhã,812,2.32,11.75,42.49,Não defeituosa
+M39,Manhã,696,5.78,19.11,77.27,Defeituosa
+M40,Tarde,835,1.59,15.28,55.3,Não defeituosa
+M41,Noite,765,4.67,15.72,52.89,Não defeituosa
+M42,Tarde,506,6.53,15.68,58.93,Defeituosa
+M43,Tarde,555,6.26,16.52,72.83,Defeituosa
+M44,Manhã,647,1.57,13.52,49.27,Não defeituosa
+M45,Manhã,536,2.32,9.88,53.52,Não defeituosa
+M46,Manhã,571,5.66,11.33,63.76,Defeituosa
+M47,Manhã,689,6.43,21.72,77.22,Defeituosa
+M48,Noite,635,3.6,11.52,61.96,Não defeituosa
+M49,Noite,398,5.26,10.42,59.56,Defeituosa
+M50,Noite,564,2.64,10.92,42.44,Não defeituosa
+M51,Manhã,538,2.29,9.91,43.67,Não defeituosa
+M52,Manhã,485,1.73,6.7,40.37,Não defeituosa
+M53,Manhã,759,1.55,18.18,53.58,Não defeituosa
+M54,Tarde,408,5.28,13.08,63.58,Defeituosa
+M55,Tarde,640,1.48,9.87,43.05,Não defeituosa
+M56,Tarde,697,1.39,12.1,57.79,Não defeituosa
+M57,Manhã,161,5.84,11.96,55.33,Defeituosa
+M58,Noite,648,3.37,11.12,44.7,Não defeituosa
+M59,Manhã,638,6.82,16.11,69.94,Defeituosa
+M60,Manhã,700,2.76,15.3,55.06,Não defeituosa
+M61,Noite,807,4.32,16.97,64.68,Não defeituosa
+M62,Noite,795,2.53,9.42,48.65,Não defeituosa
+M63,Manhã,703,2.43,7.99,45.3,Não defeituosa
+M64,Tarde,955,1.84,14.83,62.27,Não defeituosa
+M65,Noite,887,3.36,15.64,57.81,Não defeituosa
+M66,Noite,808,2.75,14.26,48.77,Não defeituosa
+M67,Noite,719,5.03,20.61,78.41,Defeituosa
+M68,Tarde,862,2.76,15.53,59.52,Não defeituosa
+M69,Tarde,730,5.89,21.89,66.42,Defeituosa
+M70,Noite,609,3.13,6.58,43.66,Não defeituosa
+M71,Manhã,754,3.48,12.01,59.79,Não defeituosa
+M72,Manhã,482,5.2,13.56,66.55,Defeituosa
+M73,Tarde,681,2.61,13.61,55.33,Não defeituosa
+M74,Noite,651,5.61,20.63,62.37,Defeituosa
+M75,Manhã,985,2.97,15.78,62.99,Não defeituosa
+M76,Tarde,864,2.25,11.36,60.15,Não defeituosa
+M77,Tarde,418,4.79,10.85,58.93,Defeituosa
+M78,Tarde,809,2.09,12.77,60.5,Não defeituosa
+M79,Noite,779,1.69,13.52,63.9,Não defeituosa
+M80,Manhã,687,2.46,10.22,56.59,Não defeituosa
+M81,Noite,386,1.96,9.2,49.3,Não defeituosa
+M82,Tarde,443,0.2,7.68,40.35,Não defeituosa
+M83,Noite,756,2.69,17.3,58.87,Não defeituosa
+M84,Tarde,380,6.13,14.92,69.61,Defeituosa
+M85,Manhã,831,4.07,14.97,62.29,Não defeituosa
+M86,Noite,461,6.11,17.24,65.88,Defeituosa
+M87,Noite,878,3.19,13.42,65.63,Não defeituosa
+M88,Manhã,725,1.42,12.56,48.76,Não defeituosa
+M89,Noite,797,1.91,15.37,53.81,Não defeituosa
+M90,Noite,449,1.85,8.44,39.79,Não defeituosa
+M91,Tarde,710,2.72,16.49,55.39,Não defeituosa
+M92,Noite,885,3.94,13.85,57.66,Não defeituosa
+M93,Tarde,805,4.0,20.85,62.04,Não defeituosa
+M94,Tarde,611,5.77,18.91,76.45,Defeituosa
+M95,Manhã,532,0.41,5.52,38.94,Não defeituosa
+M96,Noite,622,1.8,11.51,51.98,Não defeituosa
+M97,Manhã,543,1.67,6.07,42.97,Não defeituosa
+M98,Noite,525,1.42,7.33,36.23,Não defeituosa
+M99,Tarde,809,2.12,14.95,62.07,Não defeituosa
+M100,Tarde,557,5.9,19.64,68.19,Defeituosa
