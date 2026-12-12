@@ -88,7 +88,7 @@ st.sidebar.divider()
 st.sidebar.subheader("Tecnologias utilizadas")
 
 st.sidebar.markdown("""
-- Git e GitHub
+- GitHub
 - Python
 - Pandas
 - Plotly
@@ -593,7 +593,7 @@ if arquivo is not None:
 
   # Médias por cluster
 
-    st.subheader("Características operacionais médias por cluster")
+    st.subheader("Médias por cluster")
 
     medias_cluster = (
         df.groupby("cluster", as_index=False)[
