@@ -1,6 +1,6 @@
 Projeto Final da Disciplina!
 
-Descrição do Projeto!
+Descrição do Projeto
 
 Desenvolver uma interface interativa utilizando Streamlit, destinada à visualização e análise de uma base de dados de máquinas industriais, com a aplicação do algoritmo de Machine Learning K-Means para o agrupamento de máquinas com características operacionais semelhantes. 
 A empresa deseja identificar padrões de funcionamento dos equipamentos, analisar as diferenças entre máquinas defeituosas e não defeituosas e utilizar essas informações para auxiliar a equipe de manutenção na tomada de decisão. 
