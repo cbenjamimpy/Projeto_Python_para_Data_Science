@@ -9,7 +9,7 @@ Cluster número 0 no K=3.
 
 2. Quais características operacionais são predominantes nesse grupo? 
 Temperatura por vibração.
-
+teste.
 3. Existem máquinas não defeituosas com comportamento semelhante ao das máquinas defeituosas? Justifiquem. 
 
 4. Alterar o número de clusters melhora a interpretação dos dados? Comparem os resultados para K = 2, K = 3 e K = 4. 
