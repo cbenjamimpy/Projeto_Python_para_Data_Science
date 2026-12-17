@@ -18,7 +18,8 @@ A temperatura e vibração.
 
 O cluster 0 e 1 no K=2 e o cluster 2 no K =3 apresenta maquinas defeituosas e não defeituosas no mesmo cluster o que significa o comportamento semelhante entre os equipamentos.
 
-4. Alterar o número de clusters melhora a interpretação dos dados? Comparem os resultados para K = 2, K = 3 e K = 4. 
+4. Alterar o número de clusters melhora a interpretação dos dados? 
+Comparem os resultados para K = 2, K = 3 e K = 4. 
 
 Sim. Alterando para K=2 ou 3 mostra dados agrupados de maquinas defeituosas e não defeituosas. Já no K=4 é possivel visualizar os dados separados facilitando a identificação dos grupos.
 
